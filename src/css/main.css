@@ -1,11 +1,18 @@
 /* Your CSS here. */
 
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .card {
     background-color: rgb(152, 251, 152);
     margin: auto;
+    margin-top: 30px;
     padding: 30px;
-    height: 600px;
-    width: 800px;
+    height: 400px;
+    width: 600px;
     text-align: center;
 }
 
